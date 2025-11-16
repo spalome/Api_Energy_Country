@@ -1,0 +1,86 @@
+# ============================================
+#  PYTHON
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos de entorno
+.env
+.env.*
+*.env
+config/*.env
+
+# Entorno virtual
+env/
+venv/
+ENV/
+.VENV/
+.venv/
+
+# ============================================
+#  FASTAPI / UVICORN
+# ============================================
+*.log
+logs/
+uvicorn.log
+
+# ============================================
+#  MODELOS (ML)
+# ============================================
+models/*.pt
+models/*.pth
+models/*.h5
+models/*.joblib
+models/*.pickle
+models/*.pkl
+
+# Historial de entrenamiento
+training_history/
+*.ckpt
+
+# ============================================
+#  DATASETS
+# ============================================
+data/*.csv
+data/*.xlsx
+data/*.xls
+data/*.json
+datasets/
+*.db
+
+# ============================================
+#  COMPILACIÓN / BUILD
+# ============================================
+build/
+dist/
+
+# ============================================
+#  JUPYTER NOTEBOOKS
+# ============================================
+.ipynb_checkpoints
+*.ipynb
+
+# ============================================
+#  SISTEMA / OS
+# ============================================
+.DS_Store
+Thumbs.db
+
+# ============================================
+#  EDITORES & IDE
+# ============================================
+# Visual Studio Code
+.vscode/
+.settings/
+*.code-workspace
+
+# PyCharm
+.idea/
+
+# ============================================
+#  OTROS
+# ============================================
+*.tmp
+*.temp
+cache/
